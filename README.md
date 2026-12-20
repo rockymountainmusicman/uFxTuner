@@ -2,6 +2,12 @@
 
 Chromatic tuner with an adjustable reference pitch (A = 430 to 444 Hz), THRU or MUTE while tuning. A uFx plugin, built as a VST3 and a standalone app with JUCE 8.
 
+## Presets
+The bar at the top of the window lists the reference presets (A = 440, 442, 444, 432, 430 Hz) and **Your presets**. **<** and **>** step through them. **Save** asks for
+a name and stores all the current settings in `Documents / uFx Presets / uFxTuner` (a small `.ufxpreset` file, safe to copy to another
+computer); **Delete** moves one of your presets to the trash, and **Open the presets folder** shows them. The same presets appear in
+the uFxTuner built into The Workshop.
+
 ## Build
 
 ```
