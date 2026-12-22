@@ -10,7 +10,7 @@ include(FetchContent)
 FetchContent_Declare(
     JUCE
     GIT_REPOSITORY https://github.com/juce-framework/JUCE.git
-    GIT_TAG 8.0.4
+    GIT_TAG 8.0.12
     GIT_SHALLOW ON)
 FetchContent_MakeAvailable(JUCE)
 
@@ -42,6 +42,11 @@ target_compile_definitions(uFxTuner PUBLIC
     JUCE_WEB_BROWSER=0
     JUCE_USE_CURL=0
     JUCE_VST3_CAN_REPLACE_VST2=0)
+
+# ASIO drivers in the Windows standalone app. JUCE has shipped the ASIO headers since 8.0.11, so no SDK folder is needed here.
+if(WIN32)
+    target_compile_definitions(uFxTuner PUBLIC JUCE_ASIO=1)
+endif()
 
 target_link_libraries(uFxTuner
     PRIVATE
