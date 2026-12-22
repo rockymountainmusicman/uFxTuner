@@ -20,6 +20,11 @@ The VST3 and the standalone app end up in `build/uFxTuner_artefacts/Release`. On
 macOS and Linux, runs the DSP test and makes the Windows installer (`uFxTuner-Setup.exe`, under the run's artifacts).
 The installer always installs the VST3, optionally the standalone app, and can put a shortcut on the desktop.
 
+## Audio settings in the standalone app
+**Options > Audio/MIDI Settings** picks the audio device. On Windows, set **Audio device type** to **ASIO** to use your interface's own
+driver. Untick **Mute audio input** there if the tuner doesn't react. The ASIO headers come with JUCE (8.0.11 or later) under GPLv3 or
+Steinberg's proprietary licence: a closed-source release needs Steinberg's signed agreement.
+
 ## Installing (Windows, Mac and Linux)
 
 Every push builds all three on GitHub. Open the run under **Actions** and download from its artifacts:
