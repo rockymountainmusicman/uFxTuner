@@ -36,9 +36,10 @@ jobs:
       - name: Mac installer
         run: |
           version=$(sed -nE 's/^project\(uFxTuner VERSION ([0-9.]+).*/\1/p' CMakeLists.txt)
-          bash installer/mac/make-pkg.sh build/uFxTuner_artefacts/Release uFxTuner "uFx Tuner" "$version"
+          bash installer/mac/make-pkg.sh build/uFxTuner_artefacts/Release uFxTuner "The U-Tuner" "$version"   # uFxTuner is in the package IDs, which stay
+          mv dist/uFxTuner-Mac.pkg dist/TheUTuner-Mac.pkg
 
       - uses: actions/upload-artifact@v6
         with:
-          name: uFxTuner-Mac
-          path: dist/uFxTuner-Mac.pkg
+          name: TheUTuner-Mac
+          path: dist/TheUTuner-Mac.pkg

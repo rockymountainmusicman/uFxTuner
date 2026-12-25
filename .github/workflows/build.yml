@@ -55,7 +55,7 @@ jobs:
 
       - name: Linux package
         if: runner.os == 'Linux'
-        run: bash installer/linux/make-tar.sh build/uFxTuner_artefacts/Release uFxTuner
+        run: bash installer/linux/make-tar.sh build/uFxTuner_artefacts/Release TheUTuner
 
       - name: Windows installer
         if: runner.os == 'Windows'
@@ -70,12 +70,12 @@ jobs:
           $version = (Select-String -Path CMakeLists.txt -Pattern '^project\(uFxTuner VERSION ([0-9.]+)').Matches[0].Groups[1].Value
           & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DMyVersion=$version" installer\uFxTuner.iss
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          Copy-Item installer/Output/uFxTuner-Setup.exe dist/
+          Copy-Item installer/Output/TheUTuner-Setup.exe dist/
 
       - uses: actions/upload-artifact@v6
         with:
-          name: uFxTuner-${{ matrix.name }}
+          name: TheUTuner-${{ matrix.name }}
           path: |
-            dist/uFxTuner-Setup.exe
+            dist/TheUTuner-Setup.exe
             dist/VST3
-            dist/uFxTuner-Linux.tar.gz
+            dist/TheUTuner-Linux.tar.gz
