@@ -1,12 +1,12 @@
 # The U-Tuner
 
-It was called uFx Tuner until December 2026. Its files, its presets folder and this repository keep that name, so older sessions find it.
+It was called uFx Tuner until December 2026. Its files on Windows and the Mac keep that name, so older sessions find it, and presets in the uFxTuner folder are still listed.
 
 Chromatic tuner with an adjustable reference pitch (A = 430 to 444 Hz), THRU or MUTE while tuning. An Umberfield plugin, built as a VST3 and a standalone app with JUCE 8.
 
 ## Presets
 The bar at the top of the window lists the reference presets (A = 440, 442, 444, 432, 430 Hz) and **Your presets**. **<** and **>** step through them. **Save** asks for
-a name and stores all the current settings in `Documents / Umberfield Presets / uFxTuner` (a small `.ufxpreset` file, safe to copy to another
+a name and stores all the current settings in `Documents / Umberfield Presets / The U-Tuner` (a small `.ufxpreset` file, safe to copy to another
 computer); **Delete** moves one of your presets to the trash, and **Open the presets folder** shows them. The same presets appear in
 The U-Tuner built into The Workshop.
 
