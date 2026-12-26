@@ -14,14 +14,21 @@ FetchContent_Declare(
     GIT_SHALLOW ON)
 FetchContent_MakeAvailable(JUCE)
 
+# File names: Windows and the Mac keep the old one, so updates replace the old plugin and sessions find it by its file.
+# Linux had no earlier users, so its files have the new name. The codes and the bundle ID are the same on every system.
+set(FILE_NAME "uFx Tuner")
+if(UNIX AND NOT APPLE)
+    set(FILE_NAME "The U-Tuner")
+endif()
+
 juce_add_plugin(uFxTuner
     COMPANY_NAME "Umberfield Audio"
     PLUGIN_MANUFACTURER_CODE uFx1
     PLUGIN_CODE Tunr
     FORMATS VST3 Standalone AU
-    # What hosts show. The file, the codes and the bundle ID keep the old name, so older sessions still find the plugin.
+    # What hosts show. The codes and the bundle ID keep the old name, so older sessions still find the plugin.
     PLUGIN_NAME "The U-Tuner"
-    PRODUCT_NAME "uFx Tuner"
+    PRODUCT_NAME "${FILE_NAME}"
     BUNDLE_ID com.ufxaudio.ufxtuner
     MICROPHONE_PERMISSION_ENABLED TRUE
     MICROPHONE_PERMISSION_TEXT "The U-Tuner needs your audio input to process it."
