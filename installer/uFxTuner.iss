@@ -3,7 +3,7 @@
 ;   app           C:\Program Files\Umberfield Audio\uFx Tuner, with a Desktop shortcut you can untick
 ; Versions from before the Umberfield Audio folder are removed first, so no plugin is there twice. Presets and settings are kept.
 #ifndef MyVersion
-  #define MyVersion "0.1.0"
+  #define MyVersion "0.3.0"
 #endif
 #define MyApp "The U-Tuner"
 ; its name until December 2026. The files keep it, so older sessions find the plugin.

@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(uFxTuner VERSION 0.2.2 LANGUAGES C CXX)
+project(uFxTuner VERSION 0.3.0 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -54,7 +54,9 @@ target_sources(uFxTuner PRIVATE
     Source/PluginEditor.cpp
     Source/PluginEditor.h
     Source/UserPresets.h
-    Source/Look.h
+    Source/Engraved.h
+    Source/EngravedFonts.h
+    Source/NameFont.h
     Source/dsp/TunerDsp.h)
 
 target_compile_definitions(uFxTuner PUBLIC
